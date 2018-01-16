@@ -1,6 +1,6 @@
 # Welcome
 
-Here I've organized my research projects and have included the scripts and functions used in analysis in corresponding folders. The documents here are representative of the programming and analytical approaches I have used in my graduate career to analyze and visualize data in cognitive neuroscience research.
+Here I've organized my primary research projects and have included the scripts and functions used in analysis in corresponding folders. The documents here are representative of the programming and analytical approaches I have used in my graduate career to analyze and visualize data in cognitive neuroscience research.
 
 Below are descriptions of each research project and summaries of the results obtained. In addition, I have included a section with press coverage of my research.
 
@@ -11,6 +11,11 @@ In this project I used fMRI to examine how brain network metrics collected durin
 In addition, I measured other cognitive variables along with mind wandering tendency. Using computer tasks, I administered tests that measured subjects' levels of creativity and intelligence. Surprisingly, I found a positive correlation between tendency to mind wandering and creativity, and between mind wandering and intelligence. This finding was counterintuitive, and important implications for mind wandering research in cognitive neuroscience. 
 
 I published these findings in the journal _Neuropsychologia._ Georgia Tech also did a press release on this study, which was picked up by the media. Below are links to the web pages featuring this research and some of the interviews I did with various media outlets.
+
+
+## Context-Dependent Neural Responses When Viewing Affective Animal Videos
+
+
 
 
 
