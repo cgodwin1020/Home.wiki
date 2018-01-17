@@ -20,7 +20,11 @@ In this project I used fMRI to examine how brain network metrics collected durin
 
 In addition, I measured other cognitive variables along with mind wandering tendency. Using computer tasks, I administered tests that measured subjects' levels of creativity and intelligence. Surprisingly, I found a positive correlation between tendency to mind wandering and creativity, and between mind wandering and intelligence. This finding was counterintuitive, and important implications for mind wandering research in cognitive neuroscience. 
 
-I published these findings in the journal _Neuropsychologia._ Georgia Tech also did a press release on this study, which was picked up by the media. Below are links to the web pages featuring this research and some of the interviews I did with various media outlets.
+I published these findings in the journal _Neuropsychologia._ The abstract can be viewed [here](https://www.ncbi.nlm.nih.gov/pubmed/28705691). Georgia Tech also did a press release on this study, which was picked up by the media. Below are links to the web pages featuring this research and some of the interviews I did with various media outlets.
+
+**Click [here](https://drive.google.com/open?id=18AeNuopH00wm4rth405B0L_eq9bgEmHb) to listen to the live interview I gave on BBC!**
+
+
 
 
 ## Context-Dependent Neural Responses When Viewing Affective Animal Videos
