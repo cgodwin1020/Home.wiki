@@ -1,10 +1,17 @@
 # Welcome
 
-Here I've organized my primary research projects and have included the scripts and functions used in analysis in corresponding folders. The documents here are representative of the programming and analytical approaches I have used in my graduate career to analyze and visualize data in cognitive neuroscience research.
+Here I've organized my primary research projects. I have included the scripts and functions used in analysis in corresponding branches, along with code I have written for various other projects while in graduate school. The documents here are representative of the programming and analytical approaches I have used in my graduate career to analyze and visualize data in cognitive neuroscience research.
 
-Below are descriptions of each research project and summaries of the results obtained. In addition, I have included a section with press coverage of my research.
+On this page, you can first find descriptions of my primary research projects and summaries of the results obtained. In addition, I have included a section with press coverage of my research.
+
+Second, I have listed the various analytical approaches I have taken with my data. I have summarized the purpose of these approaches and how I used them in my research projects. 
+
+
 
 _
+
+## Research Projects
+
 
 ## Multimodal Investigation of Mind Wandering and Attention Lapses
 
@@ -53,6 +60,25 @@ This project was funded by Orkin Pest Control with the goal of helping the compa
 A summary of these results was presented at the 2017 Cognitive Neuroscience Society conference and can be viewed [here](https://drive.google.com/open?id=19YdcBNdzYdFZ9II8tecN7Vox605Kyamy)
 
 I am currently designing a follow-up analysis to use classification techniques (multivoxel pattern analysis) to predict emotional responses based on brain activation independent of video category. This follow-up project is in conjunction with a seminar I am currently taking the focuses on applying machine learning techniques (multivoxel pattern analysis, representational similarity analyses, etc.) to neural data.
+
+_
+
+
+## Analytical Tools
+
+### Null Hypothesis Significance Testing
+
+This includes methods such as ANOVA, multiple regression, correlations, t-tests, etc. in which I compare 2 or more conditions in an experimental paradigm and test whether they are significantly different from each other. I have used NHST at different points in all my projects
+
+### Multiple Regression in fMRI
+
+Multiple regression is commonly used in fMRI to test the extent to which your model of brain activity corresponds with the data you collected. The model consists of the time onsets of each condition of interest, which are then typically convolved with a hemodynamic response function to more accurately represent the slow temporal nature of fMRI data. Included in the model are baseline regressors that capture slow drifts in activity that occur within the scanner. Head motion can confound fMRI data, so included in the model are motion parameters, which serve as regressors of no interest and help mitigate the confounds of motion. 
+
+Multiple regression is run on a voxel-by-voxel basis (voxels are like 3-D pixels containing the brain activity time series), so tens of thousands of multiple regression analysis are run for each individual. I use a number of different methods to correct for the multiple comparison issues that arise from running this many analyses, including family-wise errors correction and false discovery rate correction.
+
+### Independent Components Analysis
+
+
 
 
 
