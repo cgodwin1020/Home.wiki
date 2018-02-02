@@ -68,17 +68,11 @@ _
 
 ## Analytical Tools
 
-### Null Hypothesis Significance Testing
+SPSS - I have used SPSS consistently in class and research throughout graduate school. Work primarily includes running ANOVAs, t-tests, and regression analyses. Additional work has included principal components analysis, factor analysis, and clustering.
 
-This includes methods such as ANOVA, multiple regression, correlations, t-tests, etc. in which I compare 2 or more conditions in an experimental paradigm and test whether they are significantly different from each other. I have used NHST at different points in all my projects
+R - I use R regularly to plot data and run analyses, including correlations, multiple regression, and linear mixed models. For example, I worked with a dataset with > 900 variables containing information on activity between pairs of brain regions. I needed to reduce the number of features in order to select the pairs of brain regions most strongly associated with the dependent variable, which was self-reported tendency to mind wander. I applied LASSO using the glmnet package and applied cross-validation using the cv.glmnet function. From here, I was able to select a small number of features that most strongly predicted mind wandering tendency; these features includes pairs of brain regions primarily in the dorsal parietal lobes and medial frontal lobes. 
 
-### Multiple Regression in fMRI
-
-Multiple regression is commonly used in fMRI to test the extent to which your model of brain activity corresponds with the data you collected. The model consists of the time onsets of each condition of interest, which are then typically convolved with a hemodynamic response function to more accurately represent the slow temporal nature of fMRI data. Included in the model are baseline regressors that capture slow drifts in activity that occur within the scanner. Head motion can confound fMRI data, so included in the model are motion parameters, which serve as regressors of no interest and help mitigate the confounds of motion. 
-
-Multiple regression is run on a voxel-by-voxel basis (voxels are like 3-D pixels containing the brain activity time series), so tens of thousands of multiple regression analysis are run for each individual. I use a number of different methods to correct for the multiple comparison issues that arise from running this many analyses, including family-wise errors correction and false discovery rate correction.
-
-### Independent Components Analysis
+I have also used R for scripting. For example, I wrote a series of scripts that generated timing files for fMRI experiments. Timing files contain the onset times for different events in an experiment, and must be included in fMRI analysis so that the software knows where in the time series to model fMRI activity. I wrote code to read in .csv files and then to extract timing information from each experimental condition. This information was then saved in new .1D files with the data formatted for fMRI analysis. The scripts are available to view under Code in the branch 'memory_encoding_fMRI'. 
 
 
 
