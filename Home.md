@@ -84,6 +84,8 @@ Python - I have used Python occasionally during my PhD program. I mostly use Pyt
 
 Linux - I use Linux regularly to batch process fMRI data using Bash. For example, I write scripts that will loop through and run MRI processing scripts across multiple datasets. Recent scripts that I have used to run MRI processing on my dissertation data can be seen under Code in the branch 'dissertation'. I also use Linux to automate short, repetitive tasks on my data files, for example, findings and replacing text, reformatting text, copying and renaming files, etc. 
 
+AFNI (Analysis of Functional Neuroimages) - This is the software I use to analyze fMRI data. I use AFNI across a number of analysis steps, including image processing the raw data, and statistical analysis (e.g., modeling the data and running regression analyses). Once I model the fMRI data for each individual dataset, I can then analyze the group-level data in AFNI as well. I run contrasts on the experimental conditions of interest, and then plot the resulting statistics heat maps on a brain. These statistics heat maps are what appear as "blobs" of color on the brain, and actually show which areas of the brain had statistically significant patterns of activity for experimental condition in the contrast. An example is here. 
+
 
 
 
