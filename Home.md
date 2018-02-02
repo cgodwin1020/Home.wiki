@@ -79,6 +79,12 @@ MATLAB - I use MATLAB extensively and for a variety of different tasks. These ta
 I have also used MATLAB to organize and preprocess data for export to other analysis software. For example, for my dissertation, I use MATLAB to import raw behavioral data consisting of information including task condition, reaction time, and choice response data. For each experimental condition, I loop through the rows of data to select the offset of each trial of interest, and the select the data (onset times, responses, response times, etc.) required for further analysis. The data are organized and stored in MATLAB structures and saved for the next processing steps. The next processing steps consist of further organizing the data into columns usable for statistical analysis, as well as calculating reaction time variance and timing onsets of each trial for MRI analysis. These outputs are saved to a table for each individual, and used in further analysis outside MATLAB. The MATLAB scripts for these and related analyses are available to view under Code in the branch 'dissertation'. 
 
 
+Python - I have used Python occasionally during my PhD program. I mostly use Python for running experiments with event-driven programming. For example, I designed an experiment to measure how the brain responds to viewing video clips designed to elicit different emotions (e.g., fear, disgust, happiness). These videos were short films typically showing animals in different contexts (e.g., in nature, in home). I used Python to randomly present each video for 15 seconds, and immediately following each video, the participant was instructed to rate how pleasant the video was. 
+
+
+Linux - I use Linux regularly to batch process fMRI data using Bash. For example, I write scripts that will loop through and run MRI processing scripts across multiple datasets. Recent scripts that I have used to run MRI processing on my dissertation data can be seen under Code in the branch 'dissertation'. I also use Linux to automate short, repetitive tasks on my data files, for example, findings and replacing text, reformatting text, copying and renaming files, etc. 
+
+
 
 
 
