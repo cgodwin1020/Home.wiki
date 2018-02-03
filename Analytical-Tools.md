@@ -1,5 +1,3 @@
-## Analytical Tools
-
 ### SPSS
 I have used SPSS consistently in class and research throughout graduate school. Work primarily includes running ANOVAs, t-tests, and regression analyses. Additional analyses have included principal components analysis, factor analysis, and clustering. For example, for class I have run factor analyses on a dataset consisting of 18 personality variables (e.g., dominance, social presence, responsibility, flexiblity, self control, etc.). This involved first running a principal components analysis on the correlation matrix of variables and obtaining a scree plot. I then ran a principal axis factor analysis using the squared multiple correlations at the initial communality estimates. I extracted five factors, and rotated the solution using promax rotation. The resulting factors reflected the most important latent personality dimensions emerging from the measured variables; for example, variables including self control, tolerance, and socialization loaded onto the first factor, whereas variables such as dominance and capacity for status loaded onto the second factor. 
 
