@@ -13,7 +13,7 @@ I have also used MATLAB to organize and preprocess data for export to other anal
 
 
 ### Python
-I have used Python occasionally during my PhD program. I mostly use Python for running experiments with event-driven programming. For example, I designed an experiment to measure how the brain responds to viewing video clips designed to elicit different emotions (e.g., fear, disgust, happiness). I used Python to randomly present each video for 15 seconds, and immediately following each video, the participant was instructed to rate how pleasant the video was. The script logged the filename and onset time of each video and the response value and reaction time for each rating. This script is available to view under Code in the branch 'affective_animal_videos', or by clicking [here](https://github.com/cgodwin1020/Home/tree/affective_animal_videos). 
+I have used Python occasionally during my PhD program. I mostly use Python for running experiments with event-driven programming. For example, I designed an experiment to measure how the brain responds to viewing video clips designed to elicit different emotions (e.g., fear, disgust, happiness). I used Python to randomly present each video for 15 seconds, and immediately following each video, the participant was instructed to rate how pleasant the video was. The script logged the filename and onset time of each video and the response value and reaction time for each rating. This script is available to view under Code in the branch 'affective_animal_videos', or by clicking [here](https://github.com/cgodwin1020/Home/blob/affective_animal_videos/experiment_1601.py).
 
 
 ### Linux
