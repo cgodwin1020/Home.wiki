@@ -4,8 +4,7 @@ Here I've organized my primary research projects. I have included the scripts an
 
 On this page, you can first find descriptions of my primary research projects and summaries of the results obtained. In addition, I have included a section with press coverage of my research.
 
-Second, I have listed the various analytical approaches I have taken with my data. I have summarized the purpose of these approaches and how I used them in my research projects. 
-
+Second, I have listed my specialized skills in analytics and programming, and have summarized some of the projects and results I've achieved with each one.
 
 
 _
