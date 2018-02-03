@@ -1,1 +1,54 @@
-d
+## Research Projects
+
+
+## Multimodal Investigation of Mind Wandering and Attention Lapses
+
+This is my dissertation topic for fulfillment of the PhD requirements. This project involves the analysis of fMRI and eye tracking data collected while participants perform simple, attention-demanding tasks in the MRI scanner. The goal of this project is to examine the neural dynamics and large-scale brain networks involved in supporting attention processes, and understand how breakdowns across these networks may lead to lapses of attention.
+
+I developed a within-subjects experimental design in which task conditions are randomly presented within experiment blocks. Programming of the experiment was done with E-Prime (visual basic). I am currently collecting and analyzing data. fMRI data analysis is conducted on our imaging center's Linux computing cluster using AFNI software for neuroimaging analysis. I am analyzing the data using general linear models to test the effect of different attention states and performance levels on patterns of brain activity. I plan to follow up this analysis by running a representational similarity analysis (a form of unsupervised multivariate pattern analysis) and employing hierarchical clustering to examine more subtle differences in brain activity that emerge from different attention states. 
+
+To analyze performance data, I developed a set of MATLAB scripts and functions for importing and preprocessing task data and calculating performance variance (i.e., variation in reaction times during the task). Data analysis and visualization is conducted with R. I analyzed performance data using linear mixed-effect models (using the lme function in R) and ran post-hoc pairwise comparison tests using R's glht function and applying Tukey's multiple comparison correction. Analysis is currently ongoing, and additional analyses include examining the ex-gaussian distributions of performance data across different attention states, modeling the performance data using hidden markov models, and applying time series analyses to the eye tracking data.
+
+_
+
+## Functional Connectivity Within and Between Intrinsic Brain Networks Correlates with Trait Mind Wandering
+
+In this project I used fMRI to examine how brain network metrics collected during resting state scans correlate with tendency to mind wander in daily life. Tendency to mind wander was measured using a 5-item questionnaire. Resting state scans are fMRI scans collected while a person lays awake in the scanner but does not perform any type of task. The brain activity observed under this condition reflects general characteristics of brain function, and can be associated with a number of measures taken outside the scanner. I collected data from 112 subjects. I used an MRI software package (AFNI) and automated the image processing steps on a Linux computer cluster using bash scripting. Because subject motion is a major confound in fMRI analysis, I used multiple regression to model 6 motion paramters in each dataset. Because I modeled the motion, the residuals were what I used for the primary analysis. In this analysis, I used AFNI to extract the time series from the brain regions of interest for each subject. I then imported these data into MATLAB, where I computed correlation matrices with each brain region's time series as a variable. I then took the triangular half of these matrices, normalized the correlation values, and then averaged the values from different sets of brain regions to reflect the functional connectivity, or "the connectedness" of larger brain networks. With this analysis, I found that increased tendency to mind wander was positively correlated with increased functional connectivity in a network called the default mode network, which is a set of brain regions import in internally directly thought. Interestingly, I also found that mind wandering was associated with increased functional connectivity between the default mode network and regions in the brain that are typically used in attention and executive control (e.g., directing attention, concentrating, etc.). All statistical analyses were conducted in R.
+
+In addition, I measured other cognitive variables along with mind wandering tendency. Using computer tasks, I administered tests that measured subjects' levels of creativity and intelligence. Surprisingly, I found a positive correlation between tendency to mind wandering and creativity, and between mind wandering and intelligence. This finding was counterintuitive, and important implications for mind wandering research in cognitive neuroscience. 
+
+I published these findings in the journal _Neuropsychologia._ The abstract can be viewed [here](https://www.ncbi.nlm.nih.gov/pubmed/28705691). Georgia Tech also did a press release on this study, which resulted in international media attention. Below are links to some of the web pages featuring this research and some of the interviews I did with various media outlets.
+
+
+**Click [here](https://drive.google.com/open?id=18AeNuopH00wm4rth405B0L_eq9bgEmHb) to listen to the live interview I gave on BBC!**
+
+
+**Click [here](https://smartdrugsmarts.com/episodes/210-mind-wandering/) to listen to the [Smart Drugs Smart](https://smartdrugsmarts.com/) podcast where I am featured discussing my mind wandering research!**
+
+
+
+**Other media publications:**
+
+
+[Georgia Tech Press Release](http://www.news.gatech.edu/2017/10/24/daydreaming-good-it-means-youre-smart)
+
+[The Guardian](https://www.theguardian.com/lifeandstyle/2017/nov/06/is-any-benefit-to-daydreaming-mind-wandering-useful-function)
+
+[BBC Persian](http://www.bbc.com/persian/world-41942576)
+
+[IFL Science](http://www.iflscience.com/brain/science-says-daydreaming-is-a-sign-of-creativity-and-intelligence/)
+
+[Reddit discussion on the publication](https://www.reddit.com/r/science/comments/78kk8p/a_tendency_for_your_mind_to_wander_is_correlated/)
+
+
+_
+
+## Context-Dependent Neural Responses When Viewing Affective Animal Videos
+
+This project was funded by Orkin Pest Control with the goal of helping the company understand how the brain responds to pests/insects in different environments (e.g., the home versus outdoors). I collected fMRI data from 20 subjects while they viewed videos clips of animals in different contexts. I designed a within-subjects experiment with videos randomly presented from different categories of animals/environments. After viewing each video, participants rated how strongly the video elicited feelings of disgust, fear, and pleasantness. I programmed the experiment using PsychoPy (Python). I analyzed the fMRI data with AFNI software using multiple regression, and found activation in unique sets of brain regions in response to categories of animal videos that primarily elicited feelings of disgust compared to fear. In addition, there was a difference in brain activation when people viewed videos of insects in a home environment compared to in nature. I ran statistics (ANOVAs and t-tests) on the emotion ratings to test the extent to which each video category elicited disgust, fear, and pleasantness. Statistical analyses were conducted in R and SPSS.
+
+A summary of these results was presented at the 2017 Cognitive Neuroscience Society conference and can be viewed [here](https://drive.google.com/open?id=19YdcBNdzYdFZ9II8tecN7Vox605Kyamy)
+
+I am currently designing a follow-up analysis to use classification techniques (multivoxel pattern analysis) to predict emotional responses based on brain activation independent of video category. This follow-up project is in conjunction with a seminar I am currently taking the focuses on applying machine learning techniques (multivoxel pattern analysis, representational similarity analyses, etc.) to neural data.
+
+_
