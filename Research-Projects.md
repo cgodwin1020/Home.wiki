@@ -1,6 +1,3 @@
-## Research Projects
-
-
 ## Multimodal Investigation of Mind Wandering and Attention Lapses
 
 This is my dissertation topic for fulfillment of the PhD requirements. This project involves the analysis of fMRI and eye tracking data collected while participants perform simple, attention-demanding tasks in the MRI scanner. The goal of this project is to examine the neural dynamics and large-scale brain networks involved in supporting attention processes, and understand how breakdowns across these networks may lead to lapses of attention.
