@@ -29,5 +29,5 @@ This is a software program used for programming and presenting computer-based ps
 ### Excel
 I use Excel regularly with small datasets to organize data, calculate descriptive statistics, and plot trends in data. 
 
-### SQlite
+### SQLite
 I started using SQLite recently to establish a local relational database at Georgia Tech's imaging research center. The goal of our database it to store a large number of MRI scans from adults and children who participate in our center's research. Different tables are used to store 1) identifying participant information, 2) de-identified information on the participants, including general health and demographic data, and 3) information about each MRI protocol. These tables are linked and if a particular researcher wants to acquire a subset of the data based on specific criteria, I can search the database for this and pass on table of the de-identified information and corresponding MRI data.
