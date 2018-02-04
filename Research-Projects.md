@@ -6,7 +6,7 @@ I developed a within-subjects experimental design in which task conditions are r
 
 To analyze performance data, I developed a set of MATLAB scripts and functions for importing and preprocessing task data and calculating performance variance (i.e., variation in reaction times during the task). Data analysis and visualization is conducted with R. I analyzed performance data using linear mixed-effect models (using the lme function in R) and ran post-hoc pairwise comparison tests using R's glht function and applying Tukey's multiple comparison correction. Analysis is currently ongoing, and additional analyses include examining the ex-gaussian distributions of performance data across different attention states, modeling the performance data using hidden markov models, and applying time series analyses to the eye tracking data.
 
-For an example of the programming I have done for this project, see [here](https://github.com/cgodwin1020/Home/tree/dissertation)
+For examples of the programming I have done for this project, see [here](https://github.com/cgodwin1020/Home/tree/dissertation)
 
 _
 
