@@ -6,6 +6,8 @@ On the page **[Research Projects](https://github.com/cgodwin1020/Home/wiki/Resea
 
 On the page **[Analytical Tools](https://github.com/cgodwin1020/Home/wiki/Analytical-Tools)**, I have listed my specialized skills in analytics and programming, and have summarized my experience along with some of the projects and results I've achieved with each one.
 
+On the page [Press](https://github.com/cgodwin1020/Home/wiki/Press), I have organized links to the various press coverage and news sources that my research has received over the years. 
+
 
 
 
