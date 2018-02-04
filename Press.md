@@ -1,4 +1,5 @@
-### Below are links to the various press coverage and news sources that my research has received over the years.
+Below are links to the various press coverage and news sources that my research has received over the years.
+
 
 I published a study in Neuropsychologia titled _Functional Connectivity Within and Between Intrinsic Brain Networks Correlates with Trait Mind Wandering_. The abstract can be viewed [here](https://www.ncbi.nlm.nih.gov/pubmed/28705691). Here are links to some of the web pages featuring this research and some of the interviews I did with various media outlets.
 
